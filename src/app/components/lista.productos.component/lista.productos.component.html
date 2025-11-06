@@ -1,0 +1,10 @@
+<div>
+    <h1>Modelos Producto Angular</h1>
+    @for(prod of productos; track prod){
+        <div>
+            <h2 style="color: blue;">{{prod.nombre}}</h2>
+            <h4>Precio: {{prod.precio}}€</h4>
+            <img src="{{prod.imagen}}" alt="foto" style="width: 150px; height: 150px;">
+        </div>
+    }
+</div>

@@ -1,0 +1,11 @@
+<div>
+    <h1>Padre Deportes</h1>
+    <h2 style="color: red;">{{mensaje}}</h2>
+    <ul>
+        @for(deport of deportes; track deport){
+            <li>
+                <app-hijodeporte [sport]="deport" (seleccionarFavoritoPadre)="seleccionarFavoritoPadre($event)"></app-hijodeporte>
+            </li>
+        }
+    </ul>
+</div>
