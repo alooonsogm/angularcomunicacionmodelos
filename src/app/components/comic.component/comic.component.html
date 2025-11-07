@@ -1,1 +1,9 @@
-<p>comic.component works!</p>
+<div style="float: left;">
+    <h3 style="color: blue;">{{comic.titulo}}</h3>
+    <h4>{{comic.descripcion}}</h4>
+    <img src="{{comic.imagen}}" alt="foto" style="width: 100px; height: 100px;">
+    <br>
+    <button (click)="marcarFavorito()" class="btn btn-info">Seleccionar favorito</button>
+    <br>
+    <button (click)="deleteComic()" class="btn btn-danger">Eliminar Comic</button>
+</div>

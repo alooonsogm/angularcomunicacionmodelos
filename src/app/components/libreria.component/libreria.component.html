@@ -1,3 +1,24 @@
 <div>
     <h1>Libreria de comics</h1>
+    <div>
+        <form #comicForm="ngForm">
+            <label>Titulo: </label>
+            <input type="text" name="cajatitulo" #cajatitulo class="form-control"><br>
+            <label>Imagen: </label>
+            <input type="text" name="cajaimagen" #cajaimagen class="form-control"><br>
+            <label>Descripcion: </label>
+            <input type="text" name="cajadescripcion" #cajadescripcion class="form-control"><br>
+            <button (click)="createComic()" class="btn btn-info">Crear Comic</button>
+        </form>
+    </div>
+    @if (comicFavorito) {
+        <div style="background-color: lightblue;">
+            <h2 style="color: red;">{{comicFavorito.titulo}}</h2>
+            <h4>{{comicFavorito.descripcion}}</h4>
+            <img src="{{comicFavorito.imagen}}" alt="foto" style="width: 100px; height: 100px;">
+        </div>
+    }
+    @for (c of comics; track c) {
+        <app-comic [comic]="c" (seleccionarFavorito)="seleccionarFavorito($event)" [index]="$index" (eliminarComic)="eliminarComic($event)"></app-comic>
+    }
 </div>

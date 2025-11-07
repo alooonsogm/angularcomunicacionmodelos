@@ -15,6 +15,8 @@ import { HijodeporteComponent } from './components/hijodeporte.component/hijodep
 import { LibreriaComponent } from './components/libreria.component/libreria.component';
 import { ComicComponent } from './components/comic.component/comic.component';
 
+import { ServiceComics } from './services/service.comics';
+
 @NgModule({
   declarations: [
     App,
@@ -31,11 +33,12 @@ import { ComicComponent } from './components/comic.component/comic.component';
   imports: [
     BrowserModule,
     routing,
-    FormsModule
+    FormsModule,
   ],
   providers: [
     provideBrowserGlobalErrorListeners(),
-    appRoutingProvider
+    appRoutingProvider,
+    ServiceComics
   ],
   bootstrap: [App]
 })
